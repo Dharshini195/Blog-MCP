@@ -601,8 +601,8 @@ This project demonstrates practical implementation of:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/devto-mcp-agent.git
-cd devto-mcp-agent
+git clone https://github.com/Dharshini195/Blog-MCP.git
+cd Blog-MCP
 ```
 
 ### Install Dependencies
