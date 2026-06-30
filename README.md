@@ -617,6 +617,7 @@ Create a `.env` file:
 
 ```env
 OPENROUTER_API_KEY=your_openrouter_api_key
+DEV_IO_API_KEY = your_dev_io_api_key
 ```
 
 ### Run the Application
